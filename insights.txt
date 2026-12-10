@@ -1,0 +1,21 @@
+## Key Insights – Titanic Dataset EDA
+
+1. **Dataset Overview:** The dataset contains 891 passenger records and 12 columns.
+
+2. **Survival Distribution:** 342 passengers survived (38.4%), while 549 passengers did not survive (61.6%).
+
+3. **Gender Distribution:** The dataset contains 577 male passengers (64.8%) and 314 female passengers (35.2%).
+
+4. **Passenger Class:** Third class has the highest number of passengers, with 491 records, followed by first class with 216 records and second class with 184 records.
+
+5. **Missing Values:** The dataset contains 866 missing cells (8.1%). The Age column has 177 missing values (19.9%), while Cabin has 687 missing values (77.1%).
+
+6. **Duplicate Records:** No duplicate rows were identified in the dataset.
+
+7. **Correlation Analysis:** Sex has the strongest reported correlation with Survived (0.540). Pclass (0.337) and Fare (0.283) also show positive correlations with Survived in the report's encoded data.
+
+8. **Family Information:** SibSp contains 608 zero values (68.2%), while Parch contains 678 zero values (76.1%).
+
+### Overall Conclusion
+
+The profiling analysis highlights differences in passenger survival, passenger-class distribution, gender composition, and missing-value patterns. Gender and passenger class show notable relationships with survival in the correlation analysis. Further visual analysis can help explore these patterns in greater detail.
